@@ -142,8 +142,8 @@ end blip
 save_screenshot(renderer: &Renderer, path: string)
     renderer.read_pixels() match
         Some(shot) ->
-            if save_png(shot, path) then print(s"wrote $path") else print(s"could not write $path: ${error()}")
-        None -> print(s"could not read the frame back: ${error()}")
+            if save_png(shot, path) then println(s"wrote $path") else println(s"could not write $path: ${error()}")
+        None -> println(s"could not read the frame back: ${error()}")
 end save_screenshot
 
 main(args: []string) -> Result[unit, string]
