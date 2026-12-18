@@ -1,5 +1,10 @@
 github.com/sysl-lang/png v0.2.4 sha256:5cc0bad5b1aebba8e4a2c6a6a3523d9262843e21d45672a426826406ca1cb63b
+github.com/sysl-lang/png v0.2.6 sha256:cb723d73ff26bf90c6b3006181c4cb020eb5019700230fd5fcdd7e6c9d3d187d
 github.com/sysl-lang/sdl3 v0.3.27 sha256:009968ed7e555e168342590c9e34e1254f9338f03f736b1135da7a0fd8b8fd99
+github.com/sysl-lang/sdl3 v0.3.30 sha256:1b7d8a7b500581144b289fb8ff6028439d591b3c42f4dfe17a28ba7e00b039bf
 github.com/sysl-lang/sdl3-image v0.3.5 sha256:033a8568322d0822aa78258770daa765b55ac21f80200765ebe7f209e8be3727
+github.com/sysl-lang/sdl3-image v0.3.6 sha256:5afcdd576f80fb376b3e28932d5e9ee4a1a33e79666bb58013aa40a90d06bed4
 github.com/sysl-lang/sdl3-mixer v0.3.6 sha256:8692d903ebee5a012b6816e14014d485708421a0a9f5affaafcc423601361601
+github.com/sysl-lang/sdl3-mixer v0.3.7 sha256:b3cfdeca1d1f7b367c8897be38254a127736bfe1c0340f85646d9eedb84d9a9b
 github.com/sysl-lang/sdl3-ttf v0.3.5 sha256:12ab773cc0068e893f50ba6bbd15c9ae545d3bcb9f5b2e64537b7ad03d0edc37
+github.com/sysl-lang/sdl3-ttf v0.3.6 sha256:e42863d17a751a27eab377ff30fd8df7f3852b8855fb3b00b928c8ec6ca801dc
